@@ -11,7 +11,7 @@ A Windows desktop app for visual storyboards of any kind: a game, a film, a book
 - **Chapters** you fly into, each with its own map
 - **All characters in one place**, whichever chapter they belong to
 - **Text formatting** for selected words, and adjustable fonts and space colours
-- **German and English**
+- **English and German**, switchable at the top right
 - Saves automatically, with undo. A story is a single `.story` file on your computer; the app does not go online.
 
 ## Install
@@ -37,7 +37,7 @@ The app is not signed, so Windows may show a warning the first time you start it
 
 English or German, both are welcome. You need a free GitHub account.
 
-- **Feature request or bug:** [open an issue](https://github.com/Ed1eee/Storyboard/issues/new/choose)
+- **Feature request or bug:** [open an issue](https://github.com/Ed1eee/Storyboard/issues/new)
 - **Comments, critique and questions:** [write in the discussions](https://github.com/Ed1eee/Storyboard/discussions)
 
 ## Build from source
@@ -45,7 +45,7 @@ English or German, both are welcome. You need a free GitHub account.
 Needs Windows and Python 3.13. In PowerShell:
 
 ```powershell
-cd Quellcode
+cd src
 py -3.13 -m venv .venv
 .venv\Scripts\pip install -r requirements.txt
 .venv\Scripts\python storyboard.py

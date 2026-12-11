@@ -10,7 +10,7 @@ from collections import Counter
 from dataclasses import asdict, dataclass, replace
 from pathlib import Path
 
-from PySide6.QtCore import (QBuffer, QPointF, QRectF, QLibraryInfo, QLocale, QSettings, QSize, QStandardPaths, Qt, QThreadPool, QTimer,
+from PySide6.QtCore import (QBuffer, QPointF, QRectF, QLibraryInfo, QSettings, QSize, QStandardPaths, Qt, QThreadPool, QTimer,
                             QTranslator, Signal)
 from PySide6.QtGui import (QAbstractTextDocumentLayout, QColor, QFont, QFontMetricsF, QGuiApplication, QIcon, QImage, QImageReader, QKeySequence, QPainter,
                            QPainterPath, QPalette, QPen, QPixmap, QPolygonF, QRadialGradient, QSyntaxHighlighter, QTextBlockFormat, QTextCharFormat, QTextCursor,
@@ -2222,8 +2222,7 @@ def main():
     app = QApplication(sys.argv[:1])
     app.setOrganizationName('Storyboard')
     app.setApplicationName('Storyboard')
-    system = 'de' if QLocale.system().language() == QLocale.Language.German else 'en'
-    use_language(QSettings().value('language', system))
+    use_language(QSettings().value('language', 'en'))
     app.setWindowIcon(QIcon(str(Path(__file__).with_name('storyboard.ico'))))
     app.styleHints().setColorScheme(Qt.ColorScheme.Dark)
     story = first_story()
