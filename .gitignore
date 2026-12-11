@@ -1,0 +1,11 @@
+# Built app and download: published under Releases, not in the repository
+/App/
+/Release/
+build/
+dist/
+.venv/
+__pycache__/
+
+# Personal stories
+*.story
+*.story-journal
