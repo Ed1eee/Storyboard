@@ -16,7 +16,7 @@ A Windows desktop app for planning the story of a game. Scenes, characters and c
 
 ## Install
 
-1. Download `Storyboard-windows.zip` from the Releases page of this repository.
+1. Download `Storyboard-windows.zip` from the [latest release](https://github.com/Ed1eee/Storyboard/releases/latest).
 2. Unzip the whole folder and start `Storyboard.exe`.
 
 The app is not signed, so Windows may show a warning the first time you start it.
@@ -32,6 +32,13 @@ The app is not signed, so Windows may show a warning the first time you start it
 | Move a card into a chapter | Drag it onto the chapter, or right-click it |
 | Open a chapter | Double-click it |
 | Move and zoom | Drag empty space, turn the mouse wheel |
+
+## Feedback
+
+English or German, both are welcome. You need a free GitHub account.
+
+- **Feature request or bug:** [open an issue](https://github.com/Ed1eee/Storyboard/issues/new/choose)
+- **Comments, critique and questions:** [write in the discussions](https://github.com/Ed1eee/Storyboard/discussions)
 
 ## Build from source
 

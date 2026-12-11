@@ -1,0 +1,13 @@
+name: Feature request
+description: Suggest something new or an improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: What would you like to be able to do?
+      description: English or German, both are fine.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: How would it help you with your story?
