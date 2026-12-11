@@ -1,6 +1,6 @@
 # Storyboard
 
-A Windows desktop app for planning the story of a game. Scenes, characters and chapters are cards on a star map that you connect like a mind map.
+A Windows desktop app for visual storyboards of any kind: a game, a film, a book or whatever you have in mind. Scenes, characters and chapters are cards on a star map that you connect like a mind map.
 
 ![Storyboard with two scenes, two characters and a chapter](docs/screenshot.png)
 
